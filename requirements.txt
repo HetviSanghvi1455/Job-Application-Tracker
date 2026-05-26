@@ -1,0 +1,8 @@
+streamlit
+PyMuPDF
+pymongo
+langchain
+langchain-google-genai
+chromadb
+python-dotenv
+langchain-community

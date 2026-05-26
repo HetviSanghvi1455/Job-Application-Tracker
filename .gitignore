@@ -1,0 +1,27 @@
+# Virtual environment
+venv/
+ENV/
+env/
+.venv/
+
+# Environment secrets
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Vector database storage / caches
+chroma_db/
+.chroma/
+
+# IDE and Editor configurations
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
